@@ -1,0 +1,17 @@
+[project]
+name = "web-search-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "agno", # Main library that includes TavilyTools
+    "google-api-python-client", # For Google Gemini integration
+    "python-dotenv", # For loading .env files
+    "requests", # Common for HTTP requests, if used in Tavily or Gemini tools
+    "openai", # If you're using OpenAI API in conjunction with Gemini or other agents
+    "aiohttp", # If your agent uses asynchronous requests # In case data manipulation is involved
+    "pandas",
+    "tavily-python>=0.7.10",
+    "google-genai>=1.28.0",
+]
